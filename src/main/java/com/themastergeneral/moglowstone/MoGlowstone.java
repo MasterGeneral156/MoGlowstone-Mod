@@ -1,5 +1,5 @@
 /**
-	Project:	Mo' Glowstone 26.3
+	Project:	Mo' Glowstone 26.4
 	File:		com.themastergeneral.moglowstone.MoGlowstone
 	Author:		TheMasterGeneral
 	Website: 	https://github.com/MasterGeneral156/MoGlowstone-Mod
@@ -73,7 +73,7 @@ public class MoGlowstone {
 
 	private void fillTab(BuildCreativeModeTabContentsEvent ev)
 	{
-		if (ev.getTabKey() == TabRegistry.MOGLOWSTONE_TAB.getKey())
+		if (ev.getTabKey() == TabRegistry.MOGLOWSTONE_TAB.key())
 		{
 			ev.accept(ItemRegistry.BLACK_GLOWSTONE_BLOCK);
 			ev.accept(ItemRegistry.BLUE_GLOWSTONE_BLOCK);
